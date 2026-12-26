@@ -1,0 +1,37 @@
+[package]
+name = "litert-android"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.1"
+description = "Safe Rust bindings for the LiteRT runtime, bundled with prebuilt Android native libraries"
+license = "Apache-2.0"
+keywords = ["litert", "tflite", "android", "inference", "machine-learning"]
+categories = ["api-bindings", "android"]
+readme = "README.md"
+links = "LiteRt"
+build = "build.rs"
+# 显式 include（覆盖 .gitignore 规则）：
+# - 发布纯源码包（crates.io 限制 .crate 文件 10MB，LiteRT 原生库不入包，
+#   使用者通过 LITERT_LIB_DIR 自行提供，见 build.rs 与 README）；
+# - 同时把 tests/ 一并带上，避免默认打包规则静默丢弃冒烟测试。
+include = [
+    "/src/**",
+    "/tests/**",
+    "/build.rs",
+    "/README.md",
+    "/LICENSE",
+    "/Cargo.toml",
+    "/Cargo.lock",
+]
+
+[lib]
+name = "litert_android"
+crate-type = ["rlib"]
+
+[dependencies]
+log = "0.4"
+thiserror = "2"
+
+[package.metadata.docs.rs]
+# docs.rs 上没有 Android 目标与 LiteRT 原生库，仅生成文档。
+targets = []

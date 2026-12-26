@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        竖屏锁定（Activity 的 screenOrientation="portrait"）会让 Google Play 隐式推断
+        应用必需 android.hardware.screen.portrait，从而把平板、桌面设备、Android XR 等
+        不具备该硬件功能的设备排除在安装范围外。这里显式声明为可选（required=true），
+        覆盖隐式推断：既保留 App 自身的竖屏体验，又不限制分发范围。
+    -->
+    <uses-feature
+        android:name="android.hardware.screen.portrait"
+        android:required="true" />
+
+     <application
+        android:name=".LiteRtApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+
+        android:theme="@style/Theme.LiteRTAndroid">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.LiteRTAndroid"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

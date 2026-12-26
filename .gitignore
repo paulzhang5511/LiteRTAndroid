@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+build
+
+# 原生库构建产物，不入库（AGENTS.md 约束）
+*.so
+/lib
+/rustlib/jniLibs
+
+# 第三方 LiteRT 源码快照与压缩包（数百 MB，不入库）
+/LiteRT-2.4.2
+/LiteRT-2.4.2.zip
+/LiteRT-2.5.0
+
+# 过大的 BiRefNet Lite 模型（约 98MB，不入库；由外部提供）
+/app/src/main/assets/birefnet_lite_512.tflite
+
+# SAM 2.1 fp16 模型（约 95MB，不入库；下载来源见 README / SPEC 能力 C）
+/app/src/main/assets/sam/*.tflite

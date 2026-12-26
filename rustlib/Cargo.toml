@@ -1,0 +1,24 @@
+[package]
+name = "rustlib"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# cdylib：供 Android 通过 JNI 加载；rlib：供桌面端单元测试与集成测试
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# 日志
+log = "0.4"
+# 错误模型
+thiserror = "2"
+
+[target.'cfg(target_os = "android")'.dependencies]
+# JNI 桥接
+jni = "0.22.4"
+android_logger = "0.14"
+# LiteRT 安全 Rust 绑定（本仓库发布 crate，仅 Android）
+litert-android = { path = "litert-android" }
+
+[dev-dependencies]
+env_logger = "0.11"

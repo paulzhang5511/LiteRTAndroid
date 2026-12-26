@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    桌面图标前景层（方案 A「剪影裁切」）：
+    紫蓝青渐变卡片 + 白色人像剪影 + 青色激光裁切线 + 透明棋盘格 + AI 星芒。
+    关键元素均位于 66dp 安全圆内，适配圆形 / 圆角方形 / 方形遮罩。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 自适应图标前景位于 108dp 画布中央的 72dp 可见区内，整体缩放
+         0.8 倍使主体约占图标的 64%，与系统其他图标的留白比例一致。 -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+    <!-- 卡片外发光（两层半透明描边近似） -->
+    <path
+        android:fillColor="#1F22D3EE"
+        android:pathData="M45,22 L63,22 A20,20 0 0 1 83,42 L83,64 A20,20 0 0 1 63,84 L45,84 A20,20 0 0 1 25,64 L25,42 A20,20 0 0 1 45,22 Z" />
+    <path
+        android:fillColor="#3322D3EE"
+        android:pathData="M44,23.5 L64,23.5 A19,19 0 0 1 83,42.5 L83,65.5 A19,19 0 0 1 64,84.5 L44,84.5 A19,19 0 0 1 25,65.5 L25,42.5 A19,19 0 0 1 44,23.5 Z" />
+    <!-- 卡片主体（裁剪到圆角矩形） -->
+    <group>
+        <clip-path android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z" />
+        <!-- 紫 → 蓝 → 青 渐变卡片 -->
+        <path android:pathData="M25,25 h58 v58 h-58 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="25"
+                    android:startY="25"
+                    android:endX="83"
+                    android:endY="83"
+                    android:type="linear">
+                    <item
+                        android:color="#FFA78BFA"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#FF60A5FA"
+                        android:offset="0.5" />
+                    <item
+                        android:color="#FF22D3EE"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 人像剪影：头部 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M40.5,45 a10.5,10.5 0 1 0 21,0 a10.5,10.5 0 1 0 -21,0 z" />
+        <!-- 人像剪影：肩部 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M35,86 C35,70.5 42,64 51,64 C60,64 67,70.5 67,86 Z" />
+        <!-- 裁切区：透明棋盘格（裁剪到右下三角） -->
+        <group>
+            <clip-path android:pathData="M83,40 L83,83 L40,83 Z" />
+            <path
+                android:fillColor="#FF0B1220"
+                android:pathData="M25,25 h58 v58 h-58 z" />
+            <path
+                android:fillColor="#FF1E293B"
+                android:pathData="M81,33 h8 v8 h-8 z M73,41 h8 v8 h-8 z M65,49 h8 v8 h-8 z M81,49 h8 v8 h-8 z M57,57 h8 v8 h-8 z M73,57 h8 v8 h-8 z M49,65 h8 v8 h-8 z M65,65 h8 v8 h-8 z M81,65 h8 v8 h-8 z M41,73 h8 v8 h-8 z M57,73 h8 v8 h-8 z M73,73 h8 v8 h-8 z M33,81 h8 v8 h-8 z M49,81 h8 v8 h-8 z M65,81 h8 v8 h-8 z M81,81 h8 v8 h-8 z" />
+        </group>
+        <!-- 激光裁切线：外光晕 + 亮芯 -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M83,40 L40,83"
+            android:strokeColor="#6622D3EE"
+            android:strokeWidth="7"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M83,40 L40,83"
+            android:strokeColor="#99E0F2FE"
+            android:strokeWidth="2.6"
+            android:strokeLineCap="round" />
+        <!-- AI 星芒 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M70,32 C70.9,37 72,38.1 77,39 C72,39.9 70.9,41 70,46 C69.1,41 68,39.9 63,39 C68,38.1 69.1,37 70,32 Z" />
+    </group>
+    <!-- 卡片描边 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z"
+        android:strokeColor="#61FFFFFF"
+        android:strokeWidth="1.4" />
+    </group>
+</vector>

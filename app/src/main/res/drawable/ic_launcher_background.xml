@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    桌面图标背景层（自适应图标 108dp 画布）：
+    深空基色 + 左上紫色辉光 + 右下青色辉光，全出血铺满，供系统遮罩裁切。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 深空对角线渐变底色 -->
+    <path android:pathData="M0,0 h108 v108 h-108 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <item
+                    android:color="#FF1A1147"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF0A1026"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FF070B14"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 左上紫色辉光 -->
+    <path android:pathData="M0,0 h108 v108 h-108 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="19.4"
+                android:centerY="13.0"
+                android:gradientRadius="67"
+                android:type="radial"
+                android:tileMode="clamp">
+                <item
+                    android:color="#9E8B5CF6"
+                    android:offset="0.0" />
+                <item
+                    android:color="#008B5CF6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 右下青色辉光 -->
+    <path android:pathData="M0,0 h108 v108 h-108 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="99.4"
+                android:centerY="102.6"
+                android:gradientRadius="59.4"
+                android:type="radial"
+                android:tileMode="clamp">
+                <item
+                    android:color="#6B22D3EE"
+                    android:offset="0.0" />
+                <item
+                    android:color="#0022D3EE"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

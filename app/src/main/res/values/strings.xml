@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteRT Verifier</string>
+    <string name="title_verify">LiteRT Verification</string>
+    <string name="brand_tagline">On-device inference, verified.</string>
+
+    <!-- 运行环境卡片 -->
+    <string name="kv_runtime">Runtime</string>
+    <string name="kv_model">Model</string>
+    <string name="kv_accelerator">Accelerator</string>
+    <string name="model_name">MobileNet V2 (224×224)</string>
+    <string name="value_unknown">Unknown</string>
+    <string name="accelerator_cpu">CPU</string>
+    <string name="accelerator_gpu">GPU</string>
+    <string name="accelerator_npu">NPU</string>
+
+    <!-- 推理区 -->
+    <string name="run_inference">Run Inference</string>
+    <string name="running">Running…</string>
+    <string name="inference_result_title">Inference Result</string>
+    <string name="stat_percent">%1$.1f%%</string>
+    <string name="stat_ms">%1$d ms</string>
+    <string name="result_time">Completed in %1$.0f ms</string>
+
+    <!-- 会话信息卡片 -->
+    <string name="session_title">Session</string>
+    <string name="kv_compile_time">Compile time</string>
+    <string name="kv_signatures">Signatures</string>
+    <string name="kv_input_tensor">Input tensor</string>
+    <string name="kv_output_tensor">Output tensor</string>
+
+    <!-- 一致性对照卡片 -->
+    <string name="section_consistency">Consistency</string>
+    <string name="consistency_run">Run Check</string>
+    <string name="compare_pair">CPU vs %1$s</string>
+    <string name="kv_cosine">Cosine similarity</string>
+    <string name="kv_max_deviation">Max abs deviation</string>
+    <string name="stat_decimal6">%1$.6f</string>
+    <string name="consistency_pass">Within tolerance</string>
+    <string name="consistency_fail">Deviation detected</string>
+
+    <!-- 基准测试卡片 -->
+    <string name="section_benchmark">Benchmark</string>
+    <string name="benchmark_run">Run Benchmark</string>
+    <string name="benchmark_runs">%1$d runs after %2$d warmup</string>
+    <string name="stat_p50">P50 (median)</string>
+    <string name="stat_p95">P95 (tail)</string>
+    <string name="stat_mean">Mean</string>
+    <string name="stat_best">Best</string>
+    <string name="stat_worst">Worst</string>
+
+    <!-- 会话操作 -->
+    <string name="rebuild_session">Rebuild Session</string>
+
+    <!-- 错误 -->
+    <string name="error_inference_failed">Inference failed. Check logcat for details.</string>
+    <string name="error_model_load_failed">Could not load the model. Reinstall the app and try again.</string>
+    <string name="error_accelerator_unavailable">Failed to compile with the selected accelerator. The device may not support it, or the model may be incompatible. Try CPU.</string>
+    <string name="error_input_prepare_failed">Could not prepare the test input.</string>
+
+    <!-- 主导航 -->
+    <string name="tab_verify">Verify</string>
+    <string name="tab_sam">SAM</string>
+
+    <!-- SAM 2.1 演示页 -->
+    <string name="title_sam">SAM 2.1 Segmentation</string>
+    <string name="sam_encode">Encode Image</string>
+    <string name="sam_reset">Reset Session</string>
+    <string name="sam_image_title">Point to segment</string>
+    <string name="sam_image_description">Demo image with segmentation mask overlay</string>
+    <string name="sam_image_missing">Demo image not loaded</string>
+    <string name="sam_image_hint_ready">Tap any object to segment it</string>
+    <string name="sam_image_hint_busy">Encoding in progress…</string>
+    <string name="sam_hint_encode_first">Encode the image first</string>
+    <string name="sam_status_title">Inference Status</string>
+    <string name="sam_kv_create_time">Session create</string>
+    <string name="sam_kv_encode_time">Encode</string>
+    <string name="sam_kv_decode_time">Decode</string>
+    <string name="sam_kv_mask_ratio">Mask coverage</string>
+    <string name="sam_millis_format">%1$d ms</string>
+    <string name="sam_mask_ratio_format">%1$.2f%%</string>
+    <string name="sam_error_image_load">Could not load the demo image.</string>
+    <string name="sam_error_session_create">Could not create the SAM session. The device may not support this accelerator. Try CPU.</string>
+    <string name="sam_error_encode">Encoding failed. Check logcat for details.</string>
+    <string name="sam_error_decode">Decoding failed. Check logcat for details.</string>
+</resources>

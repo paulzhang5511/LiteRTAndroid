@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    应用内品牌标识（与桌面自适应图标视觉一致）：
+    将桌面图标可见的中央 72dp 区域（原画布 18..90）放大 1.5 倍铺满视口，
+    背景层全出血，前景主体按桌面相同比例缩放，保证应用内与桌面图标观感统一。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 放大中央可见区：原坐标 18..90 映射到 0..108。 -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.5"
+        android:scaleY="1.5">
+        <!-- 深空对角线渐变底色（与原背景层一致）。 -->
+        <path android:pathData="M0,0 h108 v108 h-108 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="0"
+                    android:startY="0"
+                    android:endX="108"
+                    android:endY="108"
+                    android:type="linear">
+                    <item
+                        android:color="#FF1A1147"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#FF0A1026"
+                        android:offset="0.55" />
+                    <item
+                        android:color="#FF070B14"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 左上紫色辉光 -->
+        <path android:pathData="M0,0 h108 v108 h-108 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:centerX="19.4"
+                    android:centerY="13.0"
+                    android:gradientRadius="67"
+                    android:type="radial"
+                    android:tileMode="clamp">
+                    <item
+                        android:color="#9E8B5CF6"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#008B5CF6"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 右下青色辉光 -->
+        <path android:pathData="M0,0 h108 v108 h-108 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:centerX="99.4"
+                    android:centerY="102.6"
+                    android:gradientRadius="59.4"
+                    android:type="radial"
+                    android:tileMode="clamp">
+                    <item
+                        android:color="#6B22D3EE"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#0022D3EE"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 前景层：与 ic_launcher_foreground 相同的 0.8 倍安全区缩放。 -->
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:scaleX="0.8"
+            android:scaleY="0.8">
+            <path
+                android:fillColor="#1F22D3EE"
+                android:pathData="M45,22 L63,22 A20,20 0 0 1 83,42 L83,64 A20,20 0 0 1 63,84 L45,84 A20,20 0 0 1 25,64 L25,42 A20,20 0 0 1 45,22 Z" />
+            <path
+                android:fillColor="#3322D3EE"
+                android:pathData="M44,23.5 L64,23.5 A19,19 0 0 1 83,42.5 L83,65.5 A19,19 0 0 1 64,84.5 L44,84.5 A19,19 0 0 1 25,65.5 L25,42.5 A19,19 0 0 1 44,23.5 Z" />
+            <group>
+                <clip-path android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z" />
+                <path android:pathData="M25,25 h58 v58 h-58 z">
+                    <aapt:attr name="android:fillColor">
+                        <gradient
+                            android:startX="25"
+                            android:startY="25"
+                            android:endX="83"
+                            android:endY="83"
+                            android:type="linear">
+                            <item
+                                android:color="#FFA78BFA"
+                                android:offset="0.0" />
+                            <item
+                                android:color="#FF60A5FA"
+                                android:offset="0.5" />
+                            <item
+                                android:color="#FF22D3EE"
+                                android:offset="1.0" />
+                        </gradient>
+                    </aapt:attr>
+                </path>
+                <path
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M40.5,45 a10.5,10.5 0 1 0 21,0 a10.5,10.5 0 1 0 -21,0 z" />
+                <path
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M35,86 C35,70.5 42,64 51,64 C60,64 67,70.5 67,86 Z" />
+                <group>
+                    <clip-path android:pathData="M83,40 L83,83 L40,83 Z" />
+                    <path
+                        android:fillColor="#FF0B1220"
+                        android:pathData="M25,25 h58 v58 h-58 z" />
+                    <path
+                        android:fillColor="#FF1E293B"
+                        android:pathData="M81,33 h8 v8 h-8 z M73,41 h8 v8 h-8 z M65,49 h8 v8 h-8 z M81,49 h8 v8 h-8 z M57,57 h8 v8 h-8 z M73,57 h8 v8 h-8 z M49,65 h8 v8 h-8 z M65,65 h8 v8 h-8 z M81,65 h8 v8 h-8 z M41,73 h8 v8 h-8 z M57,73 h8 v8 h-8 z M73,73 h8 v8 h-8 z M33,81 h8 v8 h-8 z M49,81 h8 v8 h-8 z M65,81 h8 v8 h-8 z M81,81 h8 v8 h-8 z" />
+                </group>
+                <path
+                    android:fillColor="#00000000"
+                    android:pathData="M83,40 L40,83"
+                    android:strokeColor="#6622D3EE"
+                    android:strokeWidth="7"
+                    android:strokeLineCap="round" />
+                <path
+                    android:fillColor="#00000000"
+                    android:pathData="M83,40 L40,83"
+                    android:strokeColor="#99E0F2FE"
+                    android:strokeWidth="2.6"
+                    android:strokeLineCap="round" />
+                <path
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M70,32 C70.9,37 72,38.1 77,39 C72,39.9 70.9,41 70,46 C69.1,41 68,39.9 63,39 C68,38.1 69.1,37 70,32 Z" />
+            </group>
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z"
+                android:strokeColor="#61FFFFFF"
+                android:strokeWidth="1.4" />
+        </group>
+    </group>
+</vector>

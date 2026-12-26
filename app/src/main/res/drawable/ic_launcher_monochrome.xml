@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    桌面图标单色主题层（Android 13+ 主题图标）：
+    仅用 Alpha 轮廓表达「圆角方框 + 剪影 + 激光裁切线 + 星芒」，由系统着色。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 与前景层相同：整体缩放 0.8 倍，匹配桌面图标可见区比例。 -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+    <!-- 卡片边框 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2" />
+    <!-- 剪影（仅保留裁切线左上侧） -->
+    <group>
+        <clip-path android:pathData="M43,25 L65,25 A18,18 0 0 1 83,43 L83,65 A18,18 0 0 1 65,83 L43,83 A18,18 0 0 1 25,65 L25,43 A18,18 0 0 1 43,25 Z" />
+        <group>
+            <clip-path android:pathData="M25,25 L83,25 L83,42 L42,83 L25,83 Z" />
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M40.5,45 a10.5,10.5 0 1 0 21,0 a10.5,10.5 0 1 0 -21,0 z" />
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M35,86 C35,70.5 42,64 51,64 C60,64 67,70.5 67,86 Z" />
+        </group>
+    </group>
+    <!-- 激光裁切线 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M83,40 L40,83"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <!-- AI 星芒 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70,32 C70.9,37 72,38.1 77,39 C72,39.9 70.9,41 70,46 C69.1,41 68,39.9 63,39 C68,38.1 69.1,37 70,32 Z" />
+    </group>
+</vector>
